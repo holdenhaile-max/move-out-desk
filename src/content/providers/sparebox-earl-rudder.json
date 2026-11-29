@@ -214,16 +214,16 @@
   "facts": [
     {
       "label": "Access hours",
-      "value": "7 days a week, 6:00 a.m. to 9:00 p.m.",
-      "status": "verified",
+      "value": "The location page lists access hours of 6:00 a.m. to 9:00 p.m. The facility record lists gate hours as 7 days a week, 5:00 a.m. to 9:00 p.m.",
+      "status": "conflict",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
       "lastVerified": "2026-11-29"
     },
     {
       "label": "Customer service hours",
-      "value": "Monday to Saturday 7:00 a.m. to 7:00 p.m., Sunday 8:00 a.m. to 5:30 p.m.",
-      "status": "verified",
+      "value": "The location page lists Monday to Saturday 7:00 a.m. to 7:00 p.m. and Sunday 8:00 a.m. to 5:30 p.m. The facility record lists office hours Monday to Saturday 9:00 a.m. to 6:00 p.m. and Sunday 9:00 a.m. to 2:00 p.m.",
+      "status": "conflict",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
       "lastVerified": "2026-11-29"
@@ -231,10 +231,10 @@
     {
       "label": "All Seasons name",
       "value": "We could not reopen an All Seasons directions page at allseasonsstorage.us. SpareBox is the operator publishing rates at the address students have called All Seasons.",
-      "status": "verified",
+      "status": "unverified",
       "sourceUrl": "https://www.allseasonsstorage.us/self-storage/tx/college-station/hours-directions",
       "sourceLabel": "All Seasons directions URL, 404 on check",
-      "lastVerified": "2026-11-29"
+      "lastVerified": "2026-11-27"
     },
     {
       "label": "Rate changes",
