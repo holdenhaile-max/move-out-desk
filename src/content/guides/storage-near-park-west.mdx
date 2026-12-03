@@ -1,0 +1,73 @@
+---
+title: "Storage near Park West"
+description: "Driving miles from Park West to a storage room, and the small-unit price at each place."
+eyebrow: "West of campus"
+updated: "2026-12-03"
+order: 20
+featured: false
+schoolId: texas-am
+cityId: college-station
+sources:
+  - label: OpenStreetMap place for Park West
+    url: https://nominatim.openstreetmap.org/search?format=jsonv2&q=Park%20West%20Apartments%20College%20Station%20TX
+  - label: Driving routes from that pin
+    url: https://router.project-osrm.org/table/v1/driving/-96.3381675,30.5975450;-96.3335141,30.5957482;-96.3117538,30.6125881;-96.2938130,30.5949240;-96.2885598,30.5968821?sources=0&annotations=distance
+  - label: Storage.com listing for CubeSmart on Holleman Drive
+    url: https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/
+  - label: Storage.com listing for CubeSmart on Manuel Drive
+    url: https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/
+  - label: SmartStop at 3101 Texas Avenue South
+    url: https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south
+  - label: SpareBox on Earl Rudder
+    url: https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s
+---
+
+import UnitTable from "../../components/UnitTable.astro";
+import FaqList from "../../components/FaqList.astro";
+import { href } from "../../lib/paths";
+
+Park West is on Luther Street West, west of the stadium. If you live at White Creek, use the [White Creek page](/guides/storage-near-white-creek). If you live at Callaway House, use the [Callaway House page](/guides/storage-near-callaway-house). The miles from those places are different.
+
+No storage building is on the Park West pin. Miles below are a driving route from the OpenStreetMap pin for Park West to each building pin. Checked Dec 3, 2026. Your own drive can differ by a turn or two.
+
+Climate controlled means the room is heated and cooled. Drive-up means you can park at the door.
+
+**CubeSmart, 104 Holleman Drive. 0.48 miles.** This is the closest room. The list is drive-up only. A 5x5 is $15.60 online and $26 in the store. A 5x10 is $31.80 online and $53 in the store. No heated room was listed. The banner says first month free and 40% off. Use the in-store price unless they lock the online price in writing. Storage.com lists a $29 admin fee. CubeSmart's own page did not open. Checked Dec 3, 2026. Phone is (979) 696-1000.
+
+**CubeSmart, 219 Manuel Drive. 2.47 miles.** This is the closest room that labels a heated price. A heated 5x5 is $24.60 online and $41 in the store. A heated 5x10 is $57.60 online and $96 in the store. A drive-up 5x5 is $21.60 online and $36 in the store. Same first-month-free and 40% off banner. CubeSmart's own page did not open. Checked Dec 3, 2026. Phone is (979) 693-0551.
+
+**SmartStop, 3101 Texas Ave S. 3.85 miles.** A 5x5 that is not heated is $10 online. A 5x10 that is not heated is $22 online. A heated 5x10 is $29 online. The heated 5x5 is not on the offer list. The in-store prices were not reprinted, so do not treat the online price as the summer rate. You also pay a $29 admin fee. Checked Dec 3, 2026. Phone is (979) 335-8688.
+
+**SpareBox, 3201 Earl Rudder Freeway S. 4.68 miles.** A drive-up 5x5 is $16. A heated 5x5 is $17. A drive-up 5x10 is $22. A heated 5x10 is $31. Those rents can change with 30 days' notice. Checked Dec 3, 2026. Phone is (979) 274-0001.
+
+Sort the table by price. Each row keeps the day that price was checked.
+
+<UnitTable
+  providerIds="cubesmart-holleman,cubesmart-manuel,smartstop-texas-ave,sparebox-earl-rudder"
+  sizes="5x5,5x10"
+  caption="5x5 and 5x10 prices from Park West. Each row shows the day that price was checked."
+/>
+
+Holleman is close, and it does not label a heated room. If the boxes cannot take a Texas summer, use Manuel Drive. The wider list is the [climate page](/guides/college-station-climate-controlled).
+
+<FaqList
+  items={[
+    {
+      question: "What is the closest storage to Park West?",
+      answer:
+        "CubeSmart on Holleman Drive, 0.48 miles from the OpenStreetMap pin for Park West. A drive-up 5x5 is $15.60 online and $26 in the store. No heated room was listed. The price and the mile were checked Dec 3, 2026.",
+    },
+    {
+      question: "Where is a heated room?",
+      answer:
+        "CubeSmart on Manuel Drive, 2.47 miles. A heated 5x10 is $57.60 online and $96 in the store. Use $96 unless they lock the online price. SmartStop's heated 5x10 is $29 online, 3.85 miles away, and the in-store price was not reprinted. Checked Dec 3, 2026.",
+    },
+    {
+      question: "Is the $10 SmartStop room big enough for a dorm?",
+      answer:
+        "It is a 5x5 that is not heated, at $10 online. A 5x5 holds boxes and a few small pieces, not a couch and a bed. The heated 5x5 was not on the offer list. Checked Dec 3, 2026.",
+      href: href("/guides/dorm-unit-sizes"),
+      linkLabel: "What size fits a dorm",
+    },
+  ]}
+/>
