@@ -1,0 +1,69 @@
+---
+title: "Storage near The Rise"
+description: "Driving miles from The Rise at 717 University Drive to a storage room, and the small-unit price at each place."
+eyebrow: "University Drive"
+updated: "2026-12-05"
+order: 22
+featured: false
+schoolId: texas-am
+cityId: college-station
+sources:
+  - label: OpenStreetMap place for The Rise
+    url: https://nominatim.openstreetmap.org/search?format=jsonv2&q=The%20Rise%20717%20University%20Drive%20College%20Station%20TX
+  - label: Driving routes from that pin
+    url: https://router.project-osrm.org/table/v1/driving/-96.3428458,30.6214006;-96.3545312,30.6319057;-96.3335141,30.5957482;-96.3117538,30.6125881?sources=0&annotations=distance
+  - label: Triangle Storage
+    url: https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd
+  - label: Storage.com listing for CubeSmart on Holleman Drive
+    url: https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/
+  - label: Storage.com listing for CubeSmart on Manuel Drive
+    url: https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/
+---
+
+import UnitTable from "../../components/UnitTable.astro";
+import FaqList from "../../components/FaqList.astro";
+import { href } from "../../lib/paths";
+
+The Rise is at 717 University Drive. If you live farther up University Drive at Northgate, use the [Northgate page](/guides/storage-near-northgate). The miles from U Center are shorter. This page starts at The Rise.
+
+No storage building is at 717 University Drive. Miles below are a driving route from the OpenStreetMap pin for The Rise to each building pin. Checked Dec 5, 2026. Your own drive can differ by a turn or two.
+
+Climate controlled means the room is heated and cooled. Drive-up means you can park at the door.
+
+**Triangle Storage, 3810 Old College Road, Bryan. 1.35 miles.** This is the closest room with a published price. A 5x5 is $42 and the page marked it sold out. A 5x10 is $46 and the page marked it in stock. Those lines do not say whether the room is heated. The facility page does list temperature-controlled indoor units. Ask which price is the heated room before you put clothes in it. Prices checked Dec 4, 2026. Phone is (979) 846-3000.
+
+**CubeSmart, 104 Holleman Drive. 2.32 miles.** Drive-up rooms only. A 5x5 is $15.60 online and $26 in the store. A 5x10 is $31.80 online and $53 in the store. No heated room was listed. The banner says first month free and 40% off. Use the in-store price unless they lock the online price in writing. Storage.com lists a $29 admin fee. CubeSmart's own page did not open. Checked Dec 5, 2026. Phone is (979) 696-1000.
+
+**CubeSmart, 219 Manuel Drive. 2.54 miles.** This is the closest room that labels a heated price. A heated 5x5 is $24.60 online and $41 in the store. A heated 5x10 is $57.60 online and $96 in the store. A drive-up 5x5 is $21.60 online and $36 in the store. Same first-month-free and 40% off banner. CubeSmart's own page did not open. Checked Dec 5, 2026. Phone is (979) 693-0551.
+
+Sort the table by price. Each row keeps the day that price was checked.
+
+<UnitTable
+  providerIds="triangle-storage,cubesmart-holleman,cubesmart-manuel"
+  sizes="5x5,5x10"
+  caption="5x5 and 5x10 prices from The Rise. Each row shows the day that price was checked."
+/>
+
+Holleman is a short drive, and it does not label a heated room. If the boxes cannot take a Texas summer, use Manuel Drive. The wider list is the [climate page](/guides/college-station-climate-controlled).
+
+<FaqList
+  items={[
+    {
+      question: "What is the closest storage to The Rise?",
+      answer:
+        "Triangle Storage in Bryan, 1.35 miles from 717 University Drive. A 5x10 is $46 and in stock. The price line does not say the room is heated. The price was checked Dec 4, 2026. The mile was checked Dec 5, 2026.",
+    },
+    {
+      question: "Where is a heated room?",
+      answer:
+        "CubeSmart on Manuel Drive, 2.54 miles. A heated 5x10 is $57.60 online and $96 in the store. Use $96 unless they lock the online price. Checked Dec 5, 2026.",
+    },
+    {
+      question: "Is this the same list as the Northgate page?",
+      answer:
+        "No. The Northgate miles start at U Center Apartments. These miles start at The Rise, at 717 University Drive. Use the page that matches your building.",
+      href: href("/guides/storage-near-northgate"),
+      linkLabel: "Storage near Northgate",
+    },
+  ]}
+/>
