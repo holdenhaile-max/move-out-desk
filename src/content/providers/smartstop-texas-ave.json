@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "SmartStop at 3101 Texas Avenue South lists heated rooms and drive-up rooms. Checked Dec 4, 2026, the public offer list still did not include a heated 5x5. A 5x5 that is not heated is $10 online. A 5x10 that is not heated is $20 online. A heated 5x10 is $29 online. The in-store prices were not reprinted. The admin fee on the page is $29.",
+  "summary": "SmartStop at 3101 Texas Avenue South lists heated rooms and drive-up rooms. Checked Dec 6, 2026, the public offer list did not include a heated 5x5 or the unheated 5x5 that was $10 online on Dec 4. A 5x10 that is not heated is $20 online. A heated 5x10 is $29 online. The drive-up 10x40 is not on the list. The in-store prices were not reprinted. The admin fee on the page is $29.",
   "website": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
   "phone": "(979) 335-8688",
   "affiliateUrl": null,
@@ -19,10 +19,10 @@
       "amount": 29,
       "per": "at move-in",
       "status": "verified",
-      "note": "The page dictionary includes the line: Rent online! One-time admin fee of $29 applies. Checked Dec 4, 2026.",
+      "note": "The page dictionary includes the line: Rent online! One-time admin fee of $29 applies. Checked Dec 6, 2026.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     }
   ],
   "units": [
@@ -35,10 +35,10 @@
       "inStoreMonthly": null,
       "promo": "Not on the published offer list.",
       "status": "unverified",
-      "note": "Still not on the public offer list. A 5x5 that is not heated is $10 online. Checked Dec 4, 2026.",
+      "note": "Still not on the public offer list. The unheated 5x5 at $10 was also not on the Dec 6 list. Checked Dec 6, 2026.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Not on the published offer list"
     },
     {
@@ -49,8 +49,8 @@
       "onlineMonthly": 10,
       "inStoreMonthly": null,
       "promo": "Online price on the public offer list.",
-      "status": "verified",
-      "note": "New on the Dec 3 offer list. Inside, not labeled heated. No in-store price was printed.",
+      "status": "unverified",
+      "note": "Not on the Dec 6 public offer list. The $10 online price and Dec 4 date stay.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
       "lastVerified": "2026-12-04"
@@ -64,10 +64,10 @@
       "inStoreMonthly": 39.0,
       "promo": "First month rent free",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Only 3 units left"
     },
     {
@@ -79,10 +79,10 @@
       "inStoreMonthly": 39.0,
       "promo": "First month rent free",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Only 3 units left"
     },
     {
@@ -94,10 +94,10 @@
       "inStoreMonthly": 58.0,
       "promo": "First month rent free",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     },
     {
       "size": "10x5",
@@ -108,10 +108,10 @@
       "inStoreMonthly": 58.0,
       "promo": "First month rent free",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     },
     {
       "size": "15x5",
@@ -122,10 +122,10 @@
       "inStoreMonthly": 86.0,
       "promo": "Online price is lower than the in-store price. The page does not say how many months that lasts.",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Only 2 units left"
     },
     {
@@ -137,10 +137,10 @@
       "inStoreMonthly": 86.0,
       "promo": "First month rent free",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     },
     {
       "size": "10x10",
@@ -151,10 +151,10 @@
       "inStoreMonthly": 112.0,
       "promo": "Limited time offer. Online price is 60% under the in-store price.",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     },
     {
       "size": "10x15",
@@ -165,10 +165,10 @@
       "inStoreMonthly": 93.0,
       "promo": "Online price is lower than the in-store price. The page does not say how many months that lasts.",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Only 2 units left"
     },
     {
@@ -180,10 +180,10 @@
       "inStoreMonthly": 103.0,
       "promo": "Online price is lower than the in-store price. The page does not say how many months that lasts.",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Only 2 units left"
     },
     {
@@ -195,10 +195,10 @@
       "inStoreMonthly": 112.0,
       "promo": "Online price is lower than the in-store price. The page does not say how many months that lasts.",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Only 1 unit left"
     },
     {
@@ -210,10 +210,10 @@
       "inStoreMonthly": 151.0,
       "promo": "First month rent free",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     },
     {
       "size": "10x15",
@@ -224,10 +224,10 @@
       "inStoreMonthly": 166.0,
       "promo": "First month rent free",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     },
     {
       "size": "10x30",
@@ -238,10 +238,10 @@
       "inStoreMonthly": 182.0,
       "promo": "Online price is lower than the in-store price. The page does not say how many months that lasts.",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Only 1 unit left"
     },
     {
@@ -253,10 +253,10 @@
       "inStoreMonthly": 218.0,
       "promo": "First month rent free",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     },
     {
       "size": "10x30",
@@ -267,10 +267,10 @@
       "inStoreMonthly": 227.0,
       "promo": "Online price is lower than the in-store price. The page does not say how many months that lasts.",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Only 2 units left"
     },
     {
@@ -282,10 +282,10 @@
       "inStoreMonthly": 264.0,
       "promo": "Online price is lower than the in-store price. The page does not say how many months that lasts.",
       "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "note": "Online price checked Dec 6, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-06",
       "availability": "Only 1 unit left"
     },
     {
@@ -296,8 +296,8 @@
       "onlineMonthly": 159,
       "inStoreMonthly": 301.0,
       "promo": "Online price is lower than the in-store price. The page does not say how many months that lasts.",
-      "status": "verified",
-      "note": "Online price checked Dec 4, 2026 on the public offer list. The in-store price was not reprinted that day. The in-store number is still the Nov 27, 2026 listing.",
+      "status": "unverified",
+      "note": "Not on the Dec 6 public offer list. The $159 online price and Dec 4 date stay.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
       "lastVerified": "2026-12-04",
@@ -311,7 +311,7 @@
       "status": "verified",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     },
     {
       "label": "Gate hours",
@@ -319,7 +319,7 @@
       "status": "verified",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-04"
+      "lastVerified": "2026-12-06"
     },
     {
       "label": "Black Friday banner",
