@@ -1,0 +1,73 @@
+---
+title: "Storage near The Cambridge"
+description: "Driving miles from The Cambridge on Dominik Drive to a storage room, and the small-unit price at each place."
+eyebrow: "Dominik Drive"
+updated: "2026-12-12"
+order: 29
+featured: false
+schoolId: texas-am
+cityId: college-station
+sources:
+  - label: OpenStreetMap place for The Cambridge
+    url: https://nominatim.openstreetmap.org/search?format=jsonv2&q=The%20Cambridge%20Dominik%20Drive%20College%20Station
+  - label: Driving routes from that pin
+    url: https://router.project-osrm.org/table/v1/driving/-96.3174037,30.6213124;-96.3117538,30.6125881;-96.2985430,30.5982260;-96.2938130,30.5949240;-96.3545312,30.6319057?sources=0&annotations=distance
+  - label: Storage.com listing for CubeSmart on Manuel Drive
+    url: https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/
+  - label: U-Haul Texas Ave storage
+    url: https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/
+  - label: SmartStop at 3101 Texas Avenue South
+    url: https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south
+  - label: Triangle Storage
+    url: https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd
+---
+
+import UnitTable from "../../components/UnitTable.astro";
+import FaqList from "../../components/FaqList.astro";
+import { href } from "../../lib/paths";
+
+The Cambridge is on Dominik Drive, next to The Rail. If you live at the Lofts at Wolf Pen Creek, use the [Lofts page](/guides/storage-near-wolf-pen-creek). Manuel Drive is even closer from there.
+
+No storage building is on the Cambridge pin. Miles below are a driving route from the OpenStreetMap pin for The Cambridge to each building pin. Checked Dec 12, 2026. Your own drive can differ by a turn or two.
+
+Climate controlled means the room is heated and cooled. Drive-up means you can park at the door.
+
+**CubeSmart, 219 Manuel Drive. 1.21 miles.** This is the closest room, and it labels a heated price. A heated 5x5 is $24.60 online and $41 in the store. A heated 5x10 is $57.60 online and $96 in the store. A drive-up 5x5 is $21.60 online and $36 in the store. The banner says first month free and 40% off. Use the in-store price unless they lock the online price in writing. Storage.com lists a $29 admin fee. CubeSmart's own page did not open. Checked Dec 11, 2026. Phone is (979) 693-0551.
+
+**U-Haul, 2813 Texas Ave S. 2.48 miles.** The small rooms are inside the building. A heated 5x5 is $94.95. A heated 5x10 is $99.95. The monthly price is locked for 12 months, and the admin fee is $0. Checked Dec 12, 2026.
+
+**SmartStop, 3101 Texas Ave S. 2.72 miles.** A 5x10 that is not heated is $22 online. A heated 5x10 is $29 online. The unheated 5x5 at $10 is not on the Dec 12 list. The heated 5x5 is not on the offer list. The in-store prices were not reprinted. You also pay a $29 admin fee. Checked Dec 12, 2026. Phone is (979) 335-8688.
+
+**Triangle Storage, 3810 Old College Road, Bryan. 3.09 miles.** A 5x5 is $42 and the page marked it sold out. A 5x10 is $44 and the page marked it in stock. Those lines do not say whether the room is heated. Prices checked Dec 12, 2026. Phone is (979) 846-3000.
+
+Sort the table by price. Each row keeps the day that price was checked.
+
+<UnitTable
+  providerIds="cubesmart-manuel,uhaul-texas-ave,smartstop-texas-ave,triangle-storage"
+  sizes="5x5,5x10"
+  caption="5x5 and 5x10 prices from The Cambridge. Each row shows the day that price was checked."
+/>
+
+Manuel Drive is the short drive, and the online price is not the in-store price. Use $96 for a heated 5x10 unless they lock the online price. U-Haul is farther, and the monthly price is locked. The wider list is the [climate page](/guides/college-station-climate-controlled).
+
+<FaqList
+  items={[
+    {
+      question: "What is the closest storage to The Cambridge?",
+      answer:
+        "CubeSmart on Manuel Drive, 1.21 miles from the OpenStreetMap pin for The Cambridge on Dominik Drive. A heated 5x10 is $57.60 online and $96 in the store. Use $96 unless they lock the online price. The price was checked Dec 11, 2026. The mile was checked Dec 12, 2026.",
+    },
+    {
+      question: "Where is a heated room with a locked price?",
+      answer:
+        "U-Haul at 2813 Texas Ave S, 2.48 miles. A heated 5x10 is $99.95, locked for 12 months, and the admin fee is $0. The price and the mile were checked Dec 12, 2026.",
+    },
+    {
+      question: "Is this the same drive as the Lofts?",
+      answer:
+        "No. The Lofts are at 614 Holleman Drive East, and Manuel Drive is under half a mile from there. These miles start at The Cambridge on Dominik Drive. Manuel is still the closest room, at 1.21 miles.",
+      href: href("/guides/storage-near-wolf-pen-creek"),
+      linkLabel: "Storage near the Lofts at Wolf Pen Creek",
+    },
+  ]}
+/>
