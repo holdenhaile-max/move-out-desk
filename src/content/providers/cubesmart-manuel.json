@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "CubeSmart at 219 Manuel Drive lists heated-and-cooled and drive-up rooms. Drive-up means you can park at the door. Checked Dec 15, 2026, on Storage.com, a climate 5x10 is $40.50 online and $81 in the store, under 50% off the first 3 months. A drive-up 5x5 is $15 online and $30 in the store, down from $16.50 and $33. CubeSmart's own page did not open. Storage.com lists a $29 admin fee. Ask whether the 50% lasts only three months before you budget a summer. The drive-up 5x12 at $37.20 online was not on the Dec 15 list. That price stays Dec 5 and is unverified. The heated 10x20 is still listed as a 20x10, at $118.50 online and $237 in the store.",
+  "summary": "CubeSmart at 219 Manuel Drive lists heated-and-cooled and drive-up rooms. Drive-up means you can park at the door. Checked Dec 17, 2026, on Storage.com, a climate 5x10 is $39 online and $78 in the store, under 50% off the first 3 months. A drive-up 5x5 is $15 online and $30 in the store. A drive-up 5x12 is back at $24.50 online and $49 in the store. CubeSmart's own page did not open. Storage.com lists a $29 admin fee. The heated 10x20 is still listed as a 20x10, at $116.50 online and $233 in the store.",
   "website": "https://www.cubesmart.com/texas-self-storage/college-station-self-storage/4124.html",
   "phone": "(979) 693-0551",
   "affiliateUrl": null,
@@ -19,10 +19,10 @@
       "amount": 29,
       "per": "at move-in",
       "status": "verified",
-      "note": "Storage.com calls this a fee from the facility, due when you move in, and prints $29. CubeSmart's own page did not open on Nov 28, 2026. Checked Nov 28, 2026.",
+      "note": "Storage.com calls this a fee from the facility, due when you move in, and prints $29. CubeSmart's own page did not open. Checked Dec 17, 2026.",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-17"
     },
     {
       "id": "insurance",
@@ -43,8 +43,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
-      "note": "Storage.com lists a 5% military discount for active-duty only. Checked Dec 15, 2026."
+      "lastVerified": "2026-12-17",
+      "note": "Storage.com lists a 5% military discount for active-duty only. Checked Dec 17, 2026."
     }
   ],
   "units": [
@@ -60,20 +60,20 @@
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $20 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day.",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-17"
     },
     {
       "size": "5x10",
       "climate": true,
       "access": "1st floor, interior",
       "monthly": null,
-      "onlineMonthly": 40.5,
-      "inStoreMonthly": 81,
+      "onlineMonthly": 39,
+      "inStoreMonthly": 78,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $46.5 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -81,13 +81,13 @@
       "climate": true,
       "access": "1st floor, interior",
       "monthly": null,
-      "onlineMonthly": 63.5,
-      "inStoreMonthly": 127,
+      "onlineMonthly": 59.5,
+      "inStoreMonthly": 119,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $74 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -95,13 +95,13 @@
       "climate": true,
       "access": "1st floor, interior",
       "monthly": null,
-      "onlineMonthly": 89.5,
-      "inStoreMonthly": 179,
+      "onlineMonthly": 86,
+      "inStoreMonthly": 172,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $97 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -109,13 +109,13 @@
       "climate": true,
       "access": "1st floor, interior",
       "monthly": null,
-      "onlineMonthly": 118.5,
-      "inStoreMonthly": 237,
+      "onlineMonthly": 116.5,
+      "inStoreMonthly": 233,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "The only web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -123,13 +123,13 @@
       "climate": true,
       "access": "1st floor, interior",
       "monthly": null,
-      "onlineMonthly": 145.5,
-      "inStoreMonthly": 291,
+      "onlineMonthly": 138,
+      "inStoreMonthly": 276,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "The only web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -143,7 +143,7 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $17.5 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -151,13 +151,13 @@
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 26,
-      "inStoreMonthly": 52,
+      "onlineMonthly": 24.5,
+      "inStoreMonthly": 49,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $28 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -165,31 +165,45 @@
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 37.2,
-      "inStoreMonthly": 62,
-      "promo": "First month free and 40% off",
-      "status": "unverified",
+      "onlineMonthly": 24.5,
+      "inStoreMonthly": 49,
+      "promo": "50% off the first 3 months",
+      "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-05",
-      "note": "Not on the Dec 15 Storage.com list. The $37.20 online price and $62 in-store price stay from Dec 5."
+      "lastVerified": "2026-12-17",
+      "note": "Back on the Storage.com list Dec 17, 2026. Drive-up. It was not on the Dec 5 through Dec 15 lists. CubeSmart's own page did not open."
     },
     {
       "size": "10x10",
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 42.5,
-      "inStoreMonthly": 85,
+      "onlineMonthly": 37.5,
+      "inStoreMonthly": 75,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $49.5 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
       "size": "10x15",
+      "climate": false,
+      "access": "outside drive-up",
+      "monthly": null,
+      "onlineMonthly": 48.5,
+      "inStoreMonthly": 97,
+      "promo": "50% off the first 3 months",
+      "status": "verified",
+      "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
+      "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
+      "lastVerified": "2026-12-17",
+      "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $60.5 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
+    },
+    {
+      "size": "10x20",
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
@@ -199,21 +213,7 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
-      "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $60.5 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
-    },
-    {
-      "size": "10x20",
-      "climate": false,
-      "access": "outside drive-up",
-      "monthly": null,
-      "onlineMonthly": 55,
-      "inStoreMonthly": 110,
-      "promo": "50% off the first 3 months",
-      "status": "verified",
-      "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
-      "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $64 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -221,13 +221,13 @@
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 28.5,
-      "inStoreMonthly": 57,
+      "onlineMonthly": 27,
+      "inStoreMonthly": 54,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $33 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -235,13 +235,13 @@
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 42.5,
-      "inStoreMonthly": 85,
+      "onlineMonthly": 37.5,
+      "inStoreMonthly": 75,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $49.5 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -249,13 +249,13 @@
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 65,
-      "inStoreMonthly": 130,
+      "onlineMonthly": 62.5,
+      "inStoreMonthly": 125,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "Lowest web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. Other rooms of this size and type were listed up to $75.5 online. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -263,13 +263,13 @@
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 70,
-      "inStoreMonthly": 140,
+      "onlineMonthly": 68,
+      "inStoreMonthly": 136,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "The only web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     },
     {
@@ -277,13 +277,13 @@
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 123,
-      "inStoreMonthly": 246,
+      "onlineMonthly": 117,
+      "inStoreMonthly": 234,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "note": "The only web price on the Storage.com listing for this size and type, and the crossed-out in-store price on that card. CubeSmart's own page did not open on Nov 28, 2026. Storage.com listed this price that day."
     }
   ],
@@ -294,7 +294,7 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-17"
     },
     {
       "label": "Access hours",
@@ -302,7 +302,7 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-17"
     },
     {
       "label": "Lease",
