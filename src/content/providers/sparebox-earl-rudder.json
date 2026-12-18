@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "SpareBox lists climate, drive-up, and parking prices at 3201 Earl Rudder Freeway S. If you were looking for All Seasons, this is that address. The All Seasons directions page returned a 404. Checked Dec 16, 2026. Treat the SpareBox prices as promo rates and ask what month two costs. A climate 5x5 is $17 and a climate 5x10 is $31.",
+  "summary": "SpareBox lists climate, drive-up, and parking prices at 3201 Earl Rudder Freeway S. If you were looking for All Seasons, this is that address. The All Seasons directions page returned a 404. Checked Dec 18, 2026. Treat the SpareBox prices as promo rates and ask what month two costs. A climate 5x5 is $16 and a climate 5x10 is $32.",
   "website": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
   "phone": "(979) 274-0001",
   "affiliateUrl": null,
@@ -19,10 +19,10 @@
       "amount": null,
       "per": "at move-in",
       "status": "unverified",
-      "note": "The price footnote says other restrictions, taxes, and fees, including an administrative fee, apply. The amount is not printed.",
+      "note": "The price footnote says other restrictions, taxes, and fees, including an administrative fee, apply. The amount is not printed. Checked Dec 18, 2026.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-11-29"
+      "lastVerified": "2026-12-18"
     }
   ],
   "units": [
@@ -30,50 +30,50 @@
       "size": "5x5",
       "climate": true,
       "access": "interior, ground floor",
-      "monthly": 17,
+      "monthly": 16,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "5x10",
       "climate": true,
       "access": "interior, ground floor",
-      "monthly": 31,
+      "monthly": 32,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "5x15",
       "climate": true,
       "access": "interior, ground floor",
-      "monthly": 52,
+      "monthly": 49,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16",
-      "availability": "Not available to reserve tonight"
+      "lastVerified": "2026-12-18",
+      "availability": "In stock on the unit list"
     },
     {
       "size": "10x10",
       "climate": true,
       "access": "interior, ground floor",
-      "monthly": 48,
+      "monthly": 49,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "10x15",
@@ -85,130 +85,130 @@
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "10x20",
       "climate": true,
       "access": "interior, ground floor",
-      "monthly": 114,
+      "monthly": 116,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16",
-      "availability": "Not available to reserve tonight"
+      "lastVerified": "2026-12-18",
+      "availability": "Not available to reserve"
     },
     {
       "size": "5x5",
       "climate": false,
       "access": "traditional drive-up",
-      "monthly": 16,
+      "monthly": 14,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "5x10",
       "climate": false,
       "access": "traditional drive-up",
-      "monthly": 22,
+      "monthly": 21,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "10x10",
       "climate": false,
       "access": "traditional drive-up",
-      "monthly": 38,
+      "monthly": 42,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "10x15",
       "climate": false,
       "access": "traditional drive-up",
-      "monthly": 58,
+      "monthly": 59,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "10x20",
       "climate": false,
       "access": "traditional drive-up",
-      "monthly": 74,
+      "monthly": 68,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "10x25",
       "climate": false,
       "access": "traditional drive-up",
-      "monthly": 89,
+      "monthly": 87,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "10x30",
       "climate": false,
       "access": "traditional drive-up",
-      "monthly": 108,
+      "monthly": 105,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
       "note": "Promotional rate for new rentals. Rent can change with 30 days' notice.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "size": "10x20",
       "climate": false,
       "access": "outdoor parking",
-      "monthly": 45,
+      "monthly": 47,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
-      "note": "Parking for a vehicle. Not a room for boxes. Promotional rate for new rentals. Rent can change with 30 days' notice.",
+      "note": "Promotional rate for new rentals. Rent can change with 30 days' notice. Parking for a vehicle. Not a room for boxes. In stock on the Dec 18 unit list.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16",
-      "availability": "Not available to reserve"
+      "lastVerified": "2026-12-18",
+      "availability": "In stock on the unit list"
     },
     {
       "size": "10x30",
       "climate": false,
       "access": "outdoor parking",
-      "monthly": 59,
+      "monthly": 69,
       "promo": "Promotional rate for new rentals. Marked with an asterisk.",
       "status": "verified",
-      "note": "Parking for a vehicle. Not a room for boxes. In stock on the Dec 3 unit list. Promotional rate for new rentals. Rent can change with 30 days' notice.",
+      "note": "Promotional rate for new rentals. Rent can change with 30 days' notice. Parking for a vehicle. Not a room for boxes. Not available to reserve on Dec 18, 2026.",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16",
-      "availability": "In stock on the unit list"
+      "lastVerified": "2026-12-18",
+      "availability": "Not available to reserve"
     }
   ],
   "facts": [
@@ -218,7 +218,7 @@
       "status": "conflict",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "label": "Customer service hours",
@@ -226,15 +226,15 @@
       "status": "conflict",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "label": "All Seasons name",
-      "value": "The All Seasons directions page at allseasonsstorage.us returned a 404. SpareBox is the operator publishing rates at the address students have called All Seasons.",
+      "value": "The All Seasons directions page at allseasonsstorage.us returned a 404 on Dec 18, 2026. SpareBox is the operator publishing rates at the address students have called All Seasons.",
       "status": "verified",
       "sourceUrl": "https://www.allseasonsstorage.us/self-storage/tx/college-station/hours-directions",
       "sourceLabel": "All Seasons directions URL, 404 on check",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-18"
     },
     {
       "label": "Rate changes",
@@ -242,7 +242,7 @@
       "status": "verified",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     },
     {
       "label": "Outdoor parking",
@@ -250,7 +250,7 @@
       "status": "verified",
       "sourceUrl": "https://www.spareboxstorage.com/storage-units/tx/college-station/3201-earl-rudder-freeway-s",
       "sourceLabel": "SpareBox Earl Rudder",
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-18"
     }
   ],
   "gaps": [
