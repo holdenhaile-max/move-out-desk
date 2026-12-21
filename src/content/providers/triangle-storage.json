@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "Triangle Storage at 3810 Old College Road in Bryan. Checked Dec 20, 2026 on the facility unit list, a 5x10 is $44 and a 10x10 is $62. The price lines do not say whether the room is heated. A 5x5 at $42, a 10x20 at $190, an 8x25 at $198, a 13x25 at $244, and a 15x22 at $251 were not on the Dec 20 list, so those prices stay unverified.",
+  "summary": "Triangle Storage at 3810 Old College Road in Bryan. Checked Dec 21, 2026, a 5x10 is $44 and a 10x10 is $62. The facility FAQ says the sizes are climate controlled. A one-time admin fee is $29, and protection starts at $12 a month. A 5x5 at $42, a 10x20 at $190, an 8x25 at $198, a 13x25 at $244, and a 15x22 at $251 were not on the Dec 21 list, so those prices stay unverified.",
   "website": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
   "phone": "(979) 846-3000",
   "affiliateUrl": null,
@@ -16,106 +16,117 @@
     {
       "id": "admin-fee",
       "label": "Administrative fee",
-      "amount": null,
+      "amount": 29,
       "per": "at move-in",
-      "status": "unverified",
-      "note": "The facility page does not print an admin fee. Checked Dec 20, 2026. Ask before you assume there is no fee.",
-      "sourceUrl": "https://www.storage.com/self-storage/texas/bryan/anytime-storage-triangle-storage-245244/",
-      "sourceLabel": "Storage.com listing for Triangle Storage",
-      "lastVerified": "2026-12-20"
+      "status": "verified",
+      "note": "The facility FAQ says a one-time $29 admin fee is added to the first payment. Checked Dec 21, 2026.",
+      "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
+      "sourceLabel": "Triangle Storage",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "protection",
+      "label": "Required protection plan",
+      "amount": 12,
+      "per": "month, for $2,000 of coverage",
+      "status": "verified",
+      "note": "The FAQ says protection is required. A plan starts at $12 a month for $2,000 of coverage. The unit feed also lists $15 for $3,000 and $18 for $5,000. You can show a homeowner or renter policy and they waive it. Checked Dec 21, 2026.",
+      "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
+      "sourceLabel": "Triangle Storage",
+      "lastVerified": "2026-12-21"
     }
   ],
   "units": [
     {
       "size": "5x8",
-      "climate": null,
-      "access": "size listed on the facility page",
+      "climate": true,
+      "access": "climate controlled, per the facility FAQ",
       "monthly": 48,
       "availability": "Only 1 left at the lowest web rate",
       "status": "verified",
-      "note": "Lowest rent on the Triangle Storage unit list. The price line does not say whether the room is heated. Checked Dec 20, 2026.",
+      "note": "Lowest rent on the Triangle Storage unit list. The facility FAQ says the sizes are climate controlled. Checked Dec 21, 2026.",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage unit list",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "promo": "40% off the online rate for the first month"
     },
     {
       "size": "5x10",
-      "climate": null,
-      "access": "size listed on the facility page",
+      "climate": true,
+      "access": "climate controlled, per the facility FAQ",
       "monthly": 44,
       "availability": "In stock at the lowest web rate",
       "status": "verified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage unit list",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "promo": "75% off the first month, called a winter special",
-      "note": "Lowest rent on the Triangle Storage unit list. The price line does not say whether the room is heated. Checked Dec 20, 2026."
+      "note": "Lowest rent on the Triangle Storage unit list. The facility FAQ says the sizes are climate controlled. Checked Dec 21, 2026."
     },
     {
       "size": "5x12",
-      "climate": null,
-      "access": "size listed on the facility page",
+      "climate": true,
+      "access": "climate controlled, per the facility FAQ",
       "monthly": 92,
       "availability": "Only 1 left",
       "status": "verified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage unit list",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "promo": "30% off the online rate for the first month",
-      "note": "Lowest rent on the Triangle Storage unit list. The price line does not say whether the room is heated. Checked Dec 20, 2026."
+      "note": "Lowest rent on the Triangle Storage unit list. The facility FAQ says the sizes are climate controlled. Checked Dec 21, 2026."
     },
     {
       "size": "8x10",
-      "climate": null,
-      "access": "size listed on the facility page",
+      "climate": true,
+      "access": "climate controlled, per the facility FAQ",
       "monthly": 74,
       "availability": "In stock at the lowest web rate",
       "status": "verified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage unit list",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "promo": "75% off the first month, called a winter special",
-      "note": "Lowest rent on the Triangle Storage unit list. The price line does not say whether the room is heated. Checked Dec 20, 2026."
+      "note": "Lowest rent on the Triangle Storage unit list. The facility FAQ says the sizes are climate controlled. Checked Dec 21, 2026."
     },
     {
       "size": "10x10",
-      "climate": null,
-      "access": "size listed on the facility page",
+      "climate": true,
+      "access": "climate controlled, per the facility FAQ",
       "monthly": 62,
       "availability": "In stock at the lowest web rate",
       "status": "verified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage unit list",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "promo": "75% off the first month, called a winter special",
-      "note": "Lowest rent on the Triangle Storage unit list. The price line does not say whether the room is heated. Checked Dec 20, 2026."
+      "note": "Lowest rent on the Triangle Storage unit list. The facility FAQ says the sizes are climate controlled. Checked Dec 21, 2026."
     },
     {
       "size": "10x15",
-      "climate": null,
-      "access": "size listed on the facility page",
+      "climate": true,
+      "access": "climate controlled, per the facility FAQ",
       "monthly": 108,
       "availability": "Only 3 left at the lowest web rate",
       "status": "verified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage unit list",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "promo": "40% off the online rate for the first month",
-      "note": "Lowest rent on the Triangle Storage unit list. The price line does not say whether the room is heated. Checked Dec 20, 2026."
+      "note": "Lowest rent on the Triangle Storage unit list. The facility FAQ says the sizes are climate controlled. Checked Dec 21, 2026."
     },
     {
       "size": "10x25",
-      "climate": null,
-      "access": "size listed on the facility page",
+      "climate": true,
+      "access": "climate controlled, per the facility FAQ",
       "monthly": 194,
       "availability": "Only 2 left at the lowest web rate",
       "status": "verified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage unit list",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "promo": "50% off the online rate for the first month",
-      "note": "Lowest rent on the Triangle Storage unit list. The price line does not say whether the room is heated. Checked Dec 20, 2026."
+      "note": "Lowest rent on the Triangle Storage unit list. The facility FAQ says the sizes are climate controlled. Checked Dec 21, 2026."
     },
     {
       "size": "5x5",
@@ -127,32 +138,32 @@
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage",
       "lastVerified": "2026-12-16",
-      "note": "Not on the Triangle unit list on Dec 20, 2026. The $42 price and Dec 16 date stay."
+      "note": "Not on the Triangle unit list on Dec 21, 2026. The $42 price and 2026-12-16 date stay."
     },
     {
       "size": "10x12",
-      "climate": null,
-      "access": "size listed on the facility page",
+      "climate": true,
+      "access": "climate controlled, per the facility FAQ",
       "monthly": 96,
       "availability": "Only 1 left",
       "status": "verified",
-      "note": "Lowest rent on the Triangle Storage unit list. The price line does not say whether the room is heated. Checked Dec 20, 2026.",
+      "note": "Lowest rent on the Triangle Storage unit list. The facility FAQ says the sizes are climate controlled. Checked Dec 21, 2026.",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage unit list",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "promo": "50% off the online rate for the first month"
     },
     {
       "size": "10x23",
-      "climate": null,
-      "access": "size listed on the facility page",
+      "climate": true,
+      "access": "climate controlled, per the facility FAQ",
       "monthly": 204,
       "availability": "Only 1 left",
       "status": "verified",
-      "note": "Lowest rent on the Triangle Storage unit list. The price line does not say whether the room is heated. Checked Dec 20, 2026.",
+      "note": "Lowest rent on the Triangle Storage unit list. The facility FAQ says the sizes are climate controlled. Checked Dec 21, 2026.",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage unit list",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "promo": "30% off the online rate for the first month"
     },
     {
@@ -162,7 +173,7 @@
       "monthly": 198,
       "availability": "Not on the Storage.com list",
       "status": "unverified",
-      "note": "Not on the Triangle unit list on Dec 20, 2026. The $198 price and Dec 16 date stay.",
+      "note": "Not on the Triangle unit list on Dec 21, 2026. The $198 price and 2026-12-16 date stay.",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage",
       "lastVerified": "2026-12-16"
@@ -174,7 +185,7 @@
       "monthly": 190,
       "availability": "Not on the Storage.com list",
       "status": "unverified",
-      "note": "Not on the Triangle unit list on Dec 20, 2026. The $190 price and Dec 16 date stay.",
+      "note": "Not on the Triangle unit list on Dec 21, 2026. The $190 price and 2026-12-16 date stay.",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage",
       "lastVerified": "2026-12-16"
@@ -186,7 +197,7 @@
       "monthly": 244,
       "availability": "Not on the Storage.com list",
       "status": "unverified",
-      "note": "Not on the Triangle unit list on Dec 20, 2026. The $244 price and Dec 16 date stay.",
+      "note": "Not on the Triangle unit list on Dec 21, 2026. The $244 price and 2026-12-16 date stay.",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage",
       "lastVerified": "2026-12-16"
@@ -198,7 +209,7 @@
       "monthly": 251,
       "availability": "Not on the Storage.com list",
       "status": "unverified",
-      "note": "Not on the Triangle unit list on Dec 20, 2026. The $251 price and Dec 16 date stay.",
+      "note": "Not on the Triangle unit list on Dec 21, 2026. The $251 price and 2026-12-16 date stay.",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage",
       "lastVerified": "2026-12-16"
@@ -207,11 +218,11 @@
   "facts": [
     {
       "label": "Temperature control",
-      "value": "The facility page lists temperature control, indoor units, a gate, keypad entry, cameras, and a fence. It recommends temperature-controlled space for wood furniture, clothing, electronics, books, and instruments.",
+      "value": "The facility FAQ says the sizes are climate controlled. The page lists temperature control, indoor units, a gate, keypad entry, cameras, and a fence.",
       "status": "verified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-21"
     },
     {
       "label": "Students",
@@ -219,7 +230,7 @@
       "status": "verified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-21"
     },
     {
       "label": "Access hours",
@@ -227,7 +238,7 @@
       "status": "verified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage",
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-21"
     },
     {
       "label": "Call center hours",
@@ -240,11 +251,11 @@
     {
       "label": "On-site office hours",
       "value": "The hours widget lists no office hours. The FAQ says the Bryan office is open Monday through Saturday, 8:00 a.m. to 7:00 p.m., and Sunday, 8:00 a.m. to noon.",
-      "status": "conflict",
+      "status": "unverified",
       "sourceUrl": "https://www.anytimestorage.com/storage-units/tx/bryan/3810-old-college-rd",
       "sourceLabel": "Triangle Storage",
       "lastVerified": "2026-12-06",
-      "note": "Those two parts of the same page do not match."
+      "note": "The Dec 21 facility page did not repeat the office hours. The Dec 6 value and date stay."
     }
   ],
   "gaps": [
