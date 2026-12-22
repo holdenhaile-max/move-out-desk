@@ -302,14 +302,14 @@
       "climate": false,
       "access": "drive-up",
       "monthly": null,
-      "onlineMonthly": 59,
-      "inStoreMonthly": null,
+      "onlineMonthly": 58,
+      "inStoreMonthly": 116,
       "promo": "Online price on the public offer list. The page does not say how many months it lasts.",
-      "status": "unverified",
-      "note": "Not on the Dec 21 public offer list. The $59 price and 2026-12-17 date stay.",
+      "status": "verified",
+      "note": "Drive-up 10x15 is back on the Dec 22 unit list at $58 online and $116 in the store. The page does not say the room is heated.",
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-22"
     },
     {
       "size": "10x20",
