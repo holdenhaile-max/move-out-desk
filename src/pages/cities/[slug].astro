@@ -30,12 +30,12 @@ const faqs: FaqItem[] = [
   {
     question: "What is climate controlled, and what is drive-up?",
     answer:
-      `Climate controlled means the room is heated and cooled. Drive-up means you can park at the door. Parking rows are spaces for a car, not rooms for boxes. If a price says Not labeled, the listing does not say which kind of room it is. Ask before you book it. Lock N Roll is in the table. Checked Dec 21, 2026, the public offers do not print a $24 move-in fee. That $24 figure is still the Nov 28 unit list, and it is unverified. The company pricing page says there is no admin fee beyond the first month and a small lock fee, and it does not print the lock amount. Their hours are still not listed, so call ${lockPhone} before you plan to get in.`,
+      `Climate controlled means the room is heated and cooled. Drive-up means you can park at the door. Parking rows are spaces for a car, not rooms for boxes. If a price says Not labeled, the listing does not say which kind of room it is. Ask before you book it. Lock N Roll is in the table. Checked Dec 23, 2026, the public offers do not print a $24 move-in fee. That $24 figure is still the Nov 28 unit list, and it is unverified. The company pricing page says there is no admin fee beyond the first month and a small lock fee, and it does not print the lock amount. Access is 5 a.m. to 10 p.m. Checked Dec 23, 2026. Call ${lockPhone} if you need the office.`,
   },
   {
     question: "Can I trust a promo price for the whole summer?",
     answer:
-      "Use the in-store or single monthly price unless the place locks the cheaper price in writing. Checked Dec 21, 2026, Storage.com for Manuel Drive shows a lower online price and a higher in-store price under 50% off the first 3 months. CubeSmart's own page did not open. Storage.com lists the same lowest prices and a $29 admin fee. Checked Dec 22, 2026, SpareBox prices are promotional, for new rentals, may not apply to every size, and rent can change with 30 days' notice. U-Haul at Texas Ave locks the monthly price for 12 months. Checked Dec 22, 2026. Dowling Road offers 50% off the first month and does not print a price lock. Checked Dec 22, 2026. SmartStop on Texas Avenue also lists an online price, and some rooms are marked first month free. A heated 5x10 is $58 in the store. A 5x10 that is not heated is $45 in the store. Checked Dec 21, 2026.",
+      "Use the in-store or single monthly price unless the place locks the cheaper price in writing. Checked Dec 23, 2026, Storage.com for Manuel Drive shows a lower online price and a higher in-store price under 50% off the first 3 months. CubeSmart's own page did not open. Storage.com lists the same lowest prices and a $29 admin fee. Checked Dec 22, 2026, SpareBox prices are promotional, for new rentals, may not apply to every size, and rent can change with 30 days' notice. U-Haul at Texas Ave locks the monthly price for 12 months. Checked Dec 22, 2026. Dowling Road offers 50% off the first month and does not print a price lock. Checked Dec 22, 2026. SmartStop on Texas Avenue also lists an online price, and some rooms are marked first month free. A heated 5x10 is $60 in the store. A 5x10 that is not heated is $47 in the store. Checked Dec 23, 2026.",
   },
   {
     question: "What does Unverified mean?",
@@ -112,6 +112,8 @@ const jsonLd = [
   <UnitTable cityId={city.id} caption={`${city.data.name} unit prices`} />
   <FaqList items={faqs} />
   <p class="prose">
+    <a href={href("/guides/24-hour-storage-near-texas-am")}>Gate hours</a>
+    {" · "}
     <a href={href("/guides/drive-up-storage-near-texas-am")}>Drive-up storage</a>
     {" · "}
     <a href={href("/guides/what-to-bring-on-move-in-day")}>What to bring on move-in day</a>

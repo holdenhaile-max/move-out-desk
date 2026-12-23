@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "CubeSmart at 104 Holleman Drive lists drive-up rooms. Checked Dec 21, 2026, on Storage.com, a drive-up 5x5 is $9.50 online and $19 in the store, and a drive-up 5x10 is $21 online and $42 in the store. No heated room was listed. CubeSmart's own page did not open. Storage.com lists a $29 admin fee and says a security deposit is required. It does not print the deposit amount or the insurance price.",
+  "summary": "CubeSmart at 104 Holleman Drive lists drive-up rooms. Checked Dec 23, 2026, on Storage.com, a drive-up 5x5 is $9.50 online and $19 in the store, and a drive-up 5x10 is $19.50 online and $39 in the store. A drive-up 10x10 is $36 online and $72 in the store. No heated room was listed. CubeSmart's own page did not open. Storage.com lists a $29 admin fee. Access is 6 a.m. to 10 p.m.",
   "website": "https://www.cubesmart.com/texas-self-storage/college-station-self-storage/64.html",
   "phone": "(979) 696-1000",
   "affiliateUrl": null,
@@ -22,7 +22,7 @@
       "note": "Storage.com calls this a fee from the facility, due when you move in, and prints $29. CubeSmart's own page did not open. Checked Dec 21, 2026.",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "insurance",
@@ -32,8 +32,8 @@
       "status": "unverified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21",
-      "note": "Storage.com says insurance is required, that insurance is available, and that homeowners or renters insurance is accepted. It does not print a price. CubeSmart's own page did not open. Checked Dec 21, 2026."
+      "lastVerified": "2026-12-23",
+      "note": "Storage.com says insurance is required, that insurance is available, and that homeowners or renters insurance is accepted. It does not print a price. CubeSmart's own page did not open. Checked Dec 23, 2026."
     }
   ],
   "units": [
@@ -48,64 +48,64 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Storage.com listed this price. Checked Dec 21, 2026."
+      "lastVerified": "2026-12-23",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 23, 2026."
     },
     {
       "size": "5x10",
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 21,
-      "inStoreMonthly": 42,
+      "onlineMonthly": 19.5,
+      "inStoreMonthly": 39,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Storage.com listed this price. Checked Dec 21, 2026."
+      "lastVerified": "2026-12-23",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 23, 2026."
     },
     {
       "size": "5x15",
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 26,
-      "inStoreMonthly": 52,
+      "onlineMonthly": 24.5,
+      "inStoreMonthly": 49,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Storage.com listed this price. Checked Dec 21, 2026."
+      "lastVerified": "2026-12-23",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 23, 2026."
     },
     {
       "size": "5x20",
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 37.5,
-      "inStoreMonthly": 75,
+      "onlineMonthly": 36,
+      "inStoreMonthly": 72,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Storage.com listed this price. Checked Dec 21, 2026."
+      "lastVerified": "2026-12-23",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 23, 2026."
     },
     {
       "size": "10x10",
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 37.5,
-      "inStoreMonthly": 75,
+      "onlineMonthly": 36,
+      "inStoreMonthly": 72,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Storage.com listed this price. Checked Dec 21, 2026."
+      "lastVerified": "2026-12-23",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 23, 2026."
     },
     {
       "size": "10x15",
@@ -118,8 +118,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Storage.com listed this price. Checked Dec 21, 2026."
+      "lastVerified": "2026-12-23",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 23, 2026."
     },
     {
       "size": "10x20",
@@ -132,22 +132,22 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Storage.com listed this price. Checked Dec 21, 2026."
+      "lastVerified": "2026-12-23",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 23, 2026."
     },
     {
       "size": "20x20",
       "climate": false,
       "access": "outside drive-up",
       "monthly": null,
-      "onlineMonthly": 119.5,
-      "inStoreMonthly": 239,
+      "onlineMonthly": 113.5,
+      "inStoreMonthly": 227,
       "promo": "50% off the first 3 months",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-21",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Storage.com listed this price. Checked Dec 21, 2026."
+      "lastVerified": "2026-12-23",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 23, 2026."
     }
   ],
   "facts": [
@@ -157,7 +157,7 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-19"
+      "lastVerified": "2026-12-23"
     },
     {
       "label": "Access hours",
@@ -165,7 +165,7 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-19"
+      "lastVerified": "2026-12-23"
     },
     {
       "label": "Distance claim",
@@ -177,11 +177,11 @@
     },
     {
       "label": "Climate-controlled units",
-      "value": "Checked Dec 19, 2026, Storage.com listed drive-up rooms, including a 5x5 and a 5x10, and did not list a heated room. CubeSmart's own page did not open.",
+      "value": "Checked Dec 23, 2026, Storage.com listed drive-up rooms, including a 5x5 and a 5x10, and did not list a heated room. CubeSmart's own page did not open.",
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-104-holleman-drive-63265/",
       "sourceLabel": "Storage.com listing for CubeSmart on Holleman Drive",
-      "lastVerified": "2026-12-19"
+      "lastVerified": "2026-12-23"
     },
     {
       "label": "Deliveries",
