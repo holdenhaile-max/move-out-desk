@@ -34,6 +34,17 @@
       "sourceUrl": "https://www.premiumspaces.com/pricing",
       "sourceLabel": "Premium Spaces pricing",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "insurance",
+      "label": "Required tenant insurance",
+      "amount": null,
+      "per": "month, unless you show your own policy",
+      "status": "unverified",
+      "note": "Premium Spaces says the rental agreement requires insurance. You can use your own policy if you give the office the declaration page within 3 days. The page does not print the monthly price. Checked Dec 26, 2026.",
+      "sourceUrl": "https://www.premiumspaces.com/tenant-insurance",
+      "sourceLabel": "Premium Spaces tenant insurance",
+      "lastVerified": "2026-12-26"
     }
   ],
   "units": [

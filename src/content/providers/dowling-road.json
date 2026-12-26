@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "Dowling Road Storage, on the U-Haul page, has heated-and-cooled rooms and drive-up rooms, with 50% off the first month. Drive-up means you can park at the door. Climate rooms are kept between 65 and 85 degrees, depending on the system. Rents are unchanged. Checked Dec 24, 2026.",
+  "summary": "Dowling Road Storage, on the U-Haul page, has heated-and-cooled rooms and drive-up rooms, with 50% off the first month. Drive-up means you can park at the door. Climate rooms are kept between 65 and 85 degrees, depending on the system. Rents are unchanged. Checked Dec 26, 2026. The listing says low cost insurance is available and does not print the price.",
   "website": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
   "phone": "(979) 220-5578",
   "affiliateUrl": null,
@@ -19,10 +19,10 @@
       "amount": 50,
       "per": "percent off the first month",
       "status": "verified",
-      "note": "The listing says 50% off the first month of rent. It does not say later months are discounted or locked. Checked Dec 24, 2026.",
+      "note": "The listing says 50% off the first month of rent. It does not say later months are discounted or locked. Checked Dec 26, 2026.",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "admin-fee",
@@ -34,6 +34,17 @@
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
       "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "insurance",
+      "label": "Insurance",
+      "amount": null,
+      "per": "month, if you buy it",
+      "status": "unverified",
+      "note": "The listing says low cost insurance is available. It does not print the monthly price, the coverage limit, or whether a home policy can replace it. Checked Dec 26, 2026.",
+      "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
+      "sourceLabel": "U-Haul listing for Dowling Road Storage",
+      "lastVerified": "2026-12-26"
     }
   ],
   "units": [
@@ -46,8 +57,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026."
+      "lastVerified": "2026-12-26",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026."
     },
     {
       "size": "5x10",
@@ -58,8 +69,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026."
+      "lastVerified": "2026-12-26",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026."
     },
     {
       "size": "10x10",
@@ -70,8 +81,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026."
+      "lastVerified": "2026-12-26",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026."
     },
     {
       "size": "10x15",
@@ -82,8 +93,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026."
+      "lastVerified": "2026-12-26",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026."
     },
     {
       "size": "5x10",
@@ -94,8 +105,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026."
+      "lastVerified": "2026-12-26",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026."
     },
     {
       "size": "10x10",
@@ -106,8 +117,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026."
+      "lastVerified": "2026-12-26",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026."
     },
     {
       "size": "10x15",
@@ -118,8 +129,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026."
+      "lastVerified": "2026-12-26",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026."
     },
     {
       "size": "10x20",
@@ -130,8 +141,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026."
+      "lastVerified": "2026-12-26",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026."
     },
     {
       "size": "12x30",
@@ -139,10 +150,10 @@
       "access": "outside vehicle parking",
       "monthly": 89,
       "status": "verified",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026.",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026.",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "size": "12.5x42.5",
@@ -151,10 +162,10 @@
       "monthly": 259,
       "promo": "50% off the first month",
       "status": "verified",
-      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 24, 2026.",
+      "note": "Monthly rate on the U-Haul listing for Dowling Road Storage. Checked Dec 26, 2026.",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     }
   ],
   "facts": [
@@ -164,7 +175,7 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "label": "Access hours",
@@ -172,7 +183,7 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "label": "Spelling",
@@ -180,7 +191,7 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "label": "Features on the listing",
@@ -188,7 +199,7 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "label": "Temperature",
@@ -196,7 +207,7 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/1039365/",
       "sourceLabel": "U-Haul listing for Dowling Road Storage",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     }
   ],
   "gaps": [

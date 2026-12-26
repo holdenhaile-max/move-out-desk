@@ -23,6 +23,17 @@
       "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
       "sourceLabel": "SmartStop Texas Avenue",
       "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "protection",
+      "label": "SmartStop Protection Plan",
+      "amount": null,
+      "per": "month, at the $2,000 coverage level if you do not show insurance",
+      "status": "unverified",
+      "note": "The facility page lists tenant property protection plans. The page text says that if evidence of insurance is not provided within 30 days, the renter is enrolled at the $2,000 coverage level. It also says the plan is not insurance. The monthly price is not printed. Checked Dec 26, 2026.",
+      "sourceUrl": "https://smartstopselfstorage.com/find-storage/tx/college-station/3101-texas-avenue-south",
+      "sourceLabel": "SmartStop Texas Avenue",
+      "lastVerified": "2026-12-26"
     }
   ],
   "units": [

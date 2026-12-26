@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "Collegeboxes, a U-Haul company, will pick up at Texas A&M and store boxes at U-Haul on Texas Ave. A standard box is $56 for 4 months on the national list, and the school page adds a $37 fee per package received. Call first: the school page says room pickup is currently unavailable. Checked Dec 24, 2026. The page lists pickup on May 10, 2027.",
+  "summary": "Collegeboxes, a U-Haul company, will pick up at Texas A&M and store boxes at U-Haul on Texas Ave. A standard box is $56 for 4 months on the national list, and the school page adds a $37 fee per package received. Call first: the school page says room pickup is currently unavailable. Checked Dec 26, 2026. The page lists pickup on May 10, 2027. Included coverage is $100 per item, and extra coverage starts at $3 per extra $100.",
   "website": "https://www.collegeboxes.com/texas-am-university/",
   "phone": null,
   "affiliateUrl": null,
@@ -22,7 +22,7 @@
       "note": "This $56 is for a Collegebox, a box smaller than 24 x 16 x 18 inches, the supply-kit outer box, or a U-Haul small, medium, or large box. It is on the national list, not the Texas A&M page. Ask if your order uses it.",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "small-item",
@@ -33,7 +33,7 @@
       "note": "National storage price list. Pickup and delivery included. No registration fee on that list.",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "medium-item",
@@ -43,7 +43,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     },
     {
@@ -54,7 +54,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     },
     {
@@ -65,7 +65,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     },
     {
@@ -76,7 +76,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     },
     {
@@ -88,7 +88,7 @@
       "note": "The Texas A&M page says a $37 handling fee applies for each box received on the student's behalf. The national pricing page lists a $30 per-box handling fee for Ship to School, covering receipt, up to one month of storage, and room delivery. These are different published numbers.",
       "sourceUrl": "https://www.collegeboxes.com/texas-am-university/",
       "sourceLabel": "Collegeboxes Texas A&M page",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "handling-national",
@@ -99,7 +99,7 @@
       "note": "Described as shipment acceptance, up to one month of storage near school, and delivery to the room. The Texas A&M page prints $37 instead.",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "supply-kit",
@@ -110,7 +110,7 @@
       "note": "5 reusable boxes (24 x 16 x 18 inches), 1 roll of U-Haul tape, 5 zip ties, 1 bonus box (36 x 24 x 7 inches), 1 marker, and 10 FedEx label pouches. The page says kits ship immediately after purchase.",
       "sourceUrl": "https://www.collegeboxes.com/texas-am-university/",
       "sourceLabel": "Collegeboxes Texas A&M page",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "ship-home-instate",
@@ -123,7 +123,7 @@
       "note": "National estimate. The same section says FedEx pickup and delivery, live tracking, and no handling fees. Exact price depends on destination, size, and weight. This is not a quote to a specific hometown.",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "ship-home-regional",
@@ -135,7 +135,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     },
     {
@@ -148,7 +148,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     },
     {
@@ -160,7 +160,7 @@
       "note": "National fee schedule. The Texas A&M page says to contact them for a different date, without restating this dollar amount.",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "self-service",
@@ -170,7 +170,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     },
     {
@@ -183,7 +183,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     },
     {
@@ -192,10 +192,10 @@
       "amount": 100,
       "per": "item included, then $3 per extra $100",
       "status": "verified",
-      "note": "The national storage section says every order includes shipping protection up to $100 per box, and extra coverage starts at $3 per $100. A separate block on the Texas A&M page mentions $1,000 coverage in a U-Box style list. Which coverage applies to a given TAMU order is not spelled out in one place.",
+      "note": "The national price list says every item includes $100 of valuation coverage, and additional coverage starts at $3 per extra $100. The storage section also says shipping protection up to $100 per box. A separate block on the Texas A&M page mentions $1,000 coverage in a U-Box style list. Which coverage applies to a given Texas A&M order is not spelled out in one place. Checked Dec 26, 2026.",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "specialty-item",
@@ -206,7 +206,7 @@
       "note": "Listed under the storage tiers. The page does not give examples.",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "xxl-furniture",
@@ -216,7 +216,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     },
     {
@@ -230,7 +230,7 @@
       "note": "This is Ship to School, not Ship Home. Ship Home in-state is still $45 to $60, and that section says there is no handling fee.",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "ship-school-regional",
@@ -243,7 +243,7 @@
       "note": "The page says regional means nearby states and does not list them.",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "ship-school-coast",
@@ -255,7 +255,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/pricing/",
       "sourceLabel": "Collegeboxes pricing",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": ""
     }
   ],
@@ -263,11 +263,11 @@
   "facts": [
     {
       "label": "Published pickup",
-      "value": "The Dec 24, 2026 Texas A&M page no longer lists the December 11, 2026 pickup.",
+      "value": "The Dec 26, 2026 Texas A&M page no longer lists the December 11, 2026 pickup.",
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/texas-am-university/",
       "sourceLabel": "Collegeboxes Texas A&M page",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "note": "December 11 has passed, and the page no longer shows that date."
     },
     {
@@ -276,7 +276,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/texas-am-university/",
       "sourceLabel": "Collegeboxes Texas A&M page",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "label": "Published room delivery",
@@ -284,7 +284,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/texas-am-university/",
       "sourceLabel": "Collegeboxes Texas A&M page",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "label": "Service status on the school page",
@@ -293,7 +293,7 @@
       "note": "Both statements are on the Texas A&M page. Confirm which service can actually be booked before paying.",
       "sourceUrl": "https://www.collegeboxes.com/texas-am-university/",
       "sourceLabel": "Collegeboxes Texas A&M page",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "label": "University relationship",
@@ -301,7 +301,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/texas-am-university/",
       "sourceLabel": "Collegeboxes Texas A&M page",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "label": "Storage building",
@@ -309,7 +309,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/texas-am-university/",
       "sourceLabel": "Collegeboxes Texas A&M page",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "label": "Access while stored",
@@ -317,7 +317,7 @@
       "status": "verified",
       "sourceUrl": "https://www.collegeboxes.com/texas-am-university/",
       "sourceLabel": "Collegeboxes Texas A&M page",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     }
   ],
   "gaps": [

@@ -1,0 +1,80 @@
+---
+import { getCollection } from "astro:content";
+import { formatFeeAmount } from "../lib/facts";
+import CheckedNote from "./CheckedNote.astro";
+import StatusPill from "./StatusPill.astro";
+import SourceCite from "./SourceCite.astro";
+
+interface Props {
+  caption?: string;
+}
+const { caption } = Astro.props;
+const insuranceIds = new Set(["insurance", "protection", "safestor", "valuation"]);
+const providers = (await getCollection("providers")).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const rows = providers.flatMap((provider) =>
+  provider.data.fees
+    .filter((fee) => insuranceIds.has(fee.id))
+    .map((fee) => ({ provider, fee })),
+);
+---
+
+<div class="table-scroll">
+  <CheckedNote />
+  <table data-sortable="true">
+    <caption>{caption || "Insurance and protection on the provider pages"}</caption>
+    <thead>
+      <tr>
+        <th scope="col" aria-sort="none">
+          <button type="button" class="sort-button" data-sort="location" data-sort-name="provider">
+            Place
+          </button>
+        </th>
+        <th scope="col">What they publish</th>
+        <th scope="col" aria-sort="none">
+          <button type="button" class="sort-button" data-sort="price" data-sort-name="price">
+            Price
+          </button>
+        </th>
+        <th scope="col">Status</th>
+        <th scope="col">Source</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map(({ provider, fee }, index) => {
+          const missing = fee.amount == null;
+          return (
+            <tr
+              data-original={index}
+              data-price={missing ? undefined : String(fee.amount)}
+              data-price-missing={String(missing)}
+              data-price-type="number"
+              data-location={provider.data.name.toLowerCase()}
+              data-location-missing="false"
+              data-location-type="text"
+            >
+              <th scope="row">{provider.data.name}</th>
+              <td>
+                {fee.label}
+                <div class="small muted">{fee.per}</div>
+                {fee.note && <div class="small">{fee.note}</div>}
+              </td>
+              <td>{formatFeeAmount(fee)}</td>
+              <td>
+                <StatusPill status={fee.status} />
+              </td>
+              <td>
+                <SourceCite href={fee.sourceUrl} label={fee.sourceLabel} lastVerified={fee.lastVerified} />
+              </td>
+            </tr>
+          );
+        })
+      }
+    </tbody>
+  </table>
+</div>
+
+<script>
+  import { initSortableTables } from "../scripts/sort-table.mjs";
+  initSortableTables();
+</script>
