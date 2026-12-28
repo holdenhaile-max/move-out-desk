@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "This is the building Collegeboxes uses for Texas A&M storage. You can also rent a room here yourself. The rooms are inside the building, not drive-up. Heated-and-cooled rooms are 65 to 85 degrees, the move-in fee is $0, and the monthly price is locked for 12 months. Checked Dec 26, 2026. A heated 5x10 is $99.95. A 10x20 that is not heated is $309.95.",
+  "summary": "This is the building Collegeboxes uses for Texas A&M storage. You can also rent a room here yourself. The rooms are inside the building, not drive-up. Heated-and-cooled rooms are 65 to 85 degrees, the move-in fee is $0, and the monthly price is locked for 12 months. Checked Dec 28, 2026. A heated 5x10 is $99.95. A 10x20 that is not heated is $309.95.",
   "website": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
   "phone": "(979) 696-5111",
   "affiliateUrl": null,
@@ -19,10 +19,10 @@
       "amount": 0,
       "per": "at move-in",
       "status": "verified",
-      "note": "The page says no deposit is required and the admin fee is $0.00. Checked Dec 26, 2026.",
+      "note": "The page says no deposit is required and the admin fee is $0.00. Checked Dec 28, 2026.",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     },
     {
       "id": "lock",
@@ -30,10 +30,10 @@
       "amount": 0,
       "per": "included, listed value $11.95",
       "status": "verified",
-      "note": "Rent Now includes a free lock valued at $11.95. A reservation instead says to purchase the lock at the counter. The counter price is not listed separately. Checked Dec 26, 2026.",
+      "note": "Rent Now includes a free lock valued at $11.95. A reservation instead says to purchase the lock at the counter. The counter price is not listed separately. Checked Dec 28, 2026.",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     },
     {
       "id": "safestor",
@@ -41,10 +41,10 @@
       "amount": null,
       "per": "month, if you add it",
       "status": "unverified",
-      "note": "The Texas Ave page lists SafeStor Protection. It does not print the monthly price or the coverage limit. Checked Dec 26, 2026.",
+      "note": "The Texas Ave page lists SafeStor Protection. It does not print the monthly price or the coverage limit. Checked Dec 28, 2026.",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     }
   ],
   "units": [
@@ -57,8 +57,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     },
     {
       "size": "5x10",
@@ -69,8 +69,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     },
     {
       "size": "5x15",
@@ -80,10 +80,10 @@
       "promo": "1-year price lock",
       "availability": "",
       "status": "verified",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026.",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026.",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     },
     {
       "size": "10x10",
@@ -94,8 +94,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     },
     {
       "size": "10x15",
@@ -106,8 +106,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     },
     {
       "size": "5x5",
@@ -118,8 +118,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     },
     {
       "size": "5x10",
@@ -130,8 +130,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     },
     {
       "size": "10x10",
@@ -142,8 +142,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     },
     {
       "size": "10x15",
@@ -155,8 +155,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     },
     {
       "size": "10x20",
@@ -167,9 +167,9 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-28",
       "availability": "",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     },
     {
       "size": "10x20",
@@ -180,8 +180,8 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 26, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Monthly rate on the U-Haul Texas Ave page. Checked Dec 28, 2026."
     }
   ],
   "facts": [
@@ -191,7 +191,7 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     },
     {
       "label": "Price lock",
@@ -199,7 +199,7 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     },
     {
       "label": "Office hours",
@@ -208,7 +208,7 @@
       "note": "Collegeboxes' FAQ says this building is open Monday through Saturday 7 a.m. to 7 p.m. U-Haul's own page extends Friday to 8 p.m. Use U-Haul's page for the building hours.",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     },
     {
       "label": "Access hours",
@@ -216,7 +216,7 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     },
     {
       "label": "Rooms",
@@ -224,7 +224,7 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     },
     {
       "label": "One month free",
@@ -232,16 +232,16 @@
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-28"
     },
     {
       "label": "Holiday office hours",
-      "value": "The page lists special office hours: December 24, 2026, 7:00 a.m. to 3:00 p.m.; December 25, 2026, closed; January 1, 2027, 9:00 a.m. to 8:00 p.m.",
+      "value": "The page lists special office hours for January 1, 2027, 9:00 a.m. to 8:00 p.m. The December 24 and December 25 special hours are no longer on the page.",
       "status": "verified",
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
-      "lastVerified": "2026-12-26",
-      "note": "These hours are on the page again. Checked Dec 18, 2026. They were missing on Dec 8, 2026."
+      "lastVerified": "2026-12-28",
+      "note": "Checked Dec 28, 2026."
     },
     {
       "label": "Portable container rate",
@@ -250,7 +250,7 @@
       "sourceUrl": "https://www.uhaul.com/Locations/Self-Storage-near-College-Station-TX-77845/755037/",
       "sourceLabel": "U-Haul Texas Ave",
       "lastVerified": "2026-12-18",
-      "note": "The Dec 26 page still did not show a dollar amount. The old date stays."
+      "note": "The Dec 28 page still did not show a dollar amount. The old date stays."
     }
   ],
   "gaps": [
