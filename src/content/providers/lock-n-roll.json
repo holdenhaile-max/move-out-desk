@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "Lock N Roll on Earl Rudder Freeway lists climate rooms, interior rooms, and vehicle parking. Checked Dec 27, 2026, a climate 5x5 is $37 and a climate 5x10 is $62. A climate 10x10 is $118. Access is 5 a.m. to 10 p.m. The Dec 27 public offers do not print a $24 move-in fee. That $24 figure is still the Nov 28 unit list, and it is unverified. A climate 10x20 at $188, a climate 10x25 at $251, a climate 7.5x15 at $126, and a 12x35 parking space at $140 were not on the Dec 27 list.",
+  "summary": "Lock N Roll on Earl Rudder Freeway lists climate rooms, interior rooms, and vehicle parking. Checked Dec 29, 2026, a climate 5x5 is $37 and a climate 5x10 is $62. A climate 10x10 is $118. Access is 5 a.m. to 10 p.m. The Dec 29 public offers do not print a $24 move-in fee. That $24 figure is still the Nov 28 unit list, and it is unverified. A climate 10x20 at $188, a climate 10x25 at $251, a climate 7.5x15 at $126, and a 12x35 parking space at $140 were not on the Dec 29 list.",
   "website": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
   "phone": "(979) 693-7655",
   "affiliateUrl": null,
@@ -19,7 +19,7 @@
       "amount": 24,
       "per": "at move-in",
       "status": "unverified",
-      "note": "Still not printed on the Dec 27 public offers. The Nov 28 unit list showed $24. That figure and the Nov 28 date stay. The company pricing page, checked Dec 27, 2026, still says there is no setup or admin fee beyond the first month and a small lock fee.",
+      "note": "Still not printed on the Dec 29 public offers. The Nov 28 unit list showed $24. That figure and the Nov 28 date stay. The company pricing page, checked Dec 29, 2026, still says there is no setup or admin fee beyond the first month and a small lock fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll unit list",
       "lastVerified": "2026-11-28"
@@ -30,7 +30,7 @@
       "amount": null,
       "per": "one time, company statement",
       "status": "unverified",
-      "note": "Premium Spaces says month-to-month rentals have no setup or admin fees beyond the first month and a small lock fee. The lock amount is still not published. Checked Dec 23, 2026.",
+      "note": "Premium Spaces says month-to-month rentals have no setup or admin fees beyond the first month and a small lock fee. The lock amount is still not published. Checked Dec 29, 2026.",
       "sourceUrl": "https://www.premiumspaces.com/pricing",
       "sourceLabel": "Premium Spaces pricing",
       "lastVerified": "2026-12-23"
@@ -41,10 +41,10 @@
       "amount": null,
       "per": "month, unless you show your own policy",
       "status": "unverified",
-      "note": "Premium Spaces says the rental agreement requires insurance. You can use your own policy if you give the office the declaration page within 3 days. The page does not print the monthly price. Checked Dec 26, 2026.",
+      "note": "Premium Spaces says the rental agreement requires insurance. You can use your own policy if you give the office the declaration page within 3 days. The page does not print the monthly price. Checked Dec 29, 2026.",
       "sourceUrl": "https://www.premiumspaces.com/tenant-insurance",
       "sourceLabel": "Premium Spaces tenant insurance",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-29"
     }
   ],
   "units": [
@@ -54,10 +54,10 @@
       "access": "interior, 1st floor",
       "monthly": 37,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -66,10 +66,10 @@
       "access": "interior, 1st floor",
       "monthly": 46,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -78,10 +78,10 @@
       "access": "interior, 1st floor",
       "monthly": 62,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -90,10 +90,10 @@
       "access": "interior, 1st floor",
       "monthly": 118,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -102,10 +102,10 @@
       "access": "interior, 1st floor",
       "monthly": 133,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -115,7 +115,7 @@
       "monthly": 188,
       "status": "unverified",
       "availability": "Limited on the offer list",
-      "note": "Not on the Dec 27 public offers. The $188 price and Dec 21 date stay.",
+      "note": "Not on the Dec 29 public offers. The $188 price and 2026-12-21 date stay.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
       "lastVerified": "2026-12-21"
@@ -127,7 +127,7 @@
       "monthly": 251,
       "status": "unverified",
       "availability": "Not on the Dec 6 offer list",
-      "note": "Not on the Dec 27 public offers. The $251 price and 2026-12-04 date stay.",
+      "note": "Not on the Dec 29 public offers. The $251 price and 2026-12-04 date stay.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
       "lastVerified": "2026-12-04"
@@ -138,10 +138,10 @@
       "access": "interior, 1st floor",
       "monthly": 28,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -150,10 +150,10 @@
       "access": "interior, 1st floor",
       "monthly": 39,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -163,10 +163,10 @@
       "monthly": 71,
       "status": "verified",
       "availability": "Limited on the offer list",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "size": "10x10",
@@ -174,10 +174,10 @@
       "access": "interior, 1st floor",
       "monthly": 80,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -187,10 +187,10 @@
       "monthly": 100,
       "status": "verified",
       "availability": "Limited on the offer list",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "size": "10x15",
@@ -198,10 +198,10 @@
       "access": "interior, 1st floor",
       "monthly": 88,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -211,10 +211,10 @@
       "monthly": 118,
       "status": "verified",
       "availability": "Limited on the offer list",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "size": "7.5x15",
@@ -222,7 +222,7 @@
       "access": "interior, 1st floor",
       "monthly": 126,
       "status": "unverified",
-      "note": "Not on the Dec 27 public offers. The $126 price and 2026-12-16 date stay.",
+      "note": "Not on the Dec 29 public offers. The $126 price and 2026-12-16 date stay.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
       "lastVerified": "2026-12-16",
@@ -234,10 +234,10 @@
       "access": "interior, 1st floor",
       "monthly": 129,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "Limited on the offer list"
     },
     {
@@ -246,10 +246,10 @@
       "access": "interior, 1st floor",
       "monthly": 39,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "Limited on the offer list"
     },
     {
@@ -258,10 +258,10 @@
       "access": "interior, 1st floor",
       "monthly": 170,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "Limited on the offer list"
     },
     {
@@ -270,10 +270,10 @@
       "access": "outside parking",
       "monthly": 93,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "Limited on the offer list"
     },
     {
@@ -282,10 +282,10 @@
       "access": "outside parking",
       "monthly": 100,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "Limited on the offer list"
     },
     {
@@ -294,10 +294,10 @@
       "access": "outside parking",
       "monthly": 123,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -306,7 +306,7 @@
       "access": "outside parking",
       "monthly": 140,
       "status": "unverified",
-      "note": "Not on the Dec 27 public offers. The $140 price and 2026-11-28 date stay.",
+      "note": "Not on the Dec 29 public offers. The $140 price and 2026-11-28 date stay.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
       "lastVerified": "2026-11-28",
@@ -318,10 +318,10 @@
       "access": "outside parking",
       "monthly": 155,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -330,10 +330,10 @@
       "access": "outside parking",
       "monthly": 137,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -342,10 +342,10 @@
       "access": "outside parking",
       "monthly": 136,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "In stock on the offer list"
     },
     {
@@ -354,10 +354,10 @@
       "access": "outside parking",
       "monthly": 172,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "Limited on the offer list"
     },
     {
@@ -366,10 +366,10 @@
       "access": "outside parking",
       "monthly": 234,
       "status": "verified",
-      "note": "Monthly rate on the public offers, checked Dec 27, 2026. The public offers do not print a $24 move-in fee.",
+      "note": "Monthly rate on the public offers, checked Dec 29, 2026. The public offers do not print a $24 move-in fee.",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-29",
       "availability": "Limited on the offer list"
     }
   ],
@@ -380,7 +380,7 @@
       "status": "verified",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "label": "Sizes",
@@ -388,7 +388,7 @@
       "status": "verified",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "label": "Students",
@@ -396,7 +396,7 @@
       "status": "verified",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "label": "Lease and reservation",
@@ -404,7 +404,7 @@
       "status": "verified",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "label": "Other features",
@@ -412,7 +412,7 @@
       "status": "verified",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "label": "Office and access hours",
@@ -420,7 +420,7 @@
       "status": "verified",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "label": "Outside parking prices",
@@ -428,7 +428,7 @@
       "status": "verified",
       "sourceUrl": "https://www.premiumspaces.com/storage-locations/tx/college-station/1501-earl-rudder-fwy",
       "sourceLabel": "Lock N Roll Storage",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     }
   ],
   "gaps": [
