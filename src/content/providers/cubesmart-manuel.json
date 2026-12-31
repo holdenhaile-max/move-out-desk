@@ -7,7 +7,7 @@
   "cities": [
     "college-station"
   ],
-  "summary": "CubeSmart at 219 Manuel Drive lists heated-and-cooled and drive-up rooms. Checked Dec 29, 2026, on Storage.com, a climate 5x10 is $39 online and $78 in the store, under 50% off the first 3 months. A climate 10x10 is $59.50 online and $119 in the store. A drive-up 5x5 is $15 online and $30 in the store. CubeSmart's own page did not open. Storage.com lists a $29 admin fee. Access is 6 a.m. to 10 p.m.",
+  "summary": "CubeSmart at 219 Manuel Drive lists heated-and-cooled and drive-up rooms. Checked Dec 31, 2026, on Storage.com, a climate 5x10 is $39 online and $78 in the store, under 50% off the first 3 months. A climate 10x10 is $59.50 online and $119 in the store. A drive-up 5x5 is $15 online and $30 in the store. The climate 15x15 was not on the Dec 31 list. CubeSmart's own page did not open. Storage.com lists a $29 admin fee. Access is 6 a.m. to 10 p.m.",
   "website": "https://www.cubesmart.com/texas-self-storage/college-station-self-storage/4124.html",
   "phone": "(979) 693-0551",
   "affiliateUrl": null,
@@ -19,10 +19,10 @@
       "amount": 29,
       "per": "at move-in",
       "status": "verified",
-      "note": "Storage.com calls this a fee from the facility, due when you move in, and prints $29. CubeSmart's own page did not open. Checked Dec 29, 2026.",
+      "note": "Storage.com calls this a fee from the facility, due when you move in, and prints $29. CubeSmart's own page did not open. Checked Dec 31, 2026.",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "insurance",
@@ -30,7 +30,7 @@
       "amount": null,
       "per": "month, if you buy theirs",
       "status": "unverified",
-      "note": "Storage.com says insurance is required and that a protection plan is required. It does not print a price. CubeSmart's own page did not open. The Dec 29 Storage.com listing still does not print a price. The old date stays.",
+      "note": "Storage.com says insurance is required and that a protection plan is required. It does not print a price. CubeSmart's own page did not open. The Dec 31 Storage.com listing still does not print a price. The old date stays.",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
       "lastVerified": "2026-12-23"
@@ -43,8 +43,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Storage.com lists a 5% military discount for active-duty only. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Storage.com lists a 5% military discount for active-duty only. Checked Dec 31, 2026."
     }
   ],
   "units": [
@@ -57,10 +57,10 @@
       "inStoreMonthly": 34,
       "promo": "50% off the first 3 months",
       "status": "verified",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026.",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026.",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2026-12-31"
     },
     {
       "size": "5x10",
@@ -73,8 +73,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "10x10",
@@ -87,8 +87,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "10x15",
@@ -101,8 +101,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "10x20",
@@ -115,8 +115,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "15x15",
@@ -126,11 +126,11 @@
       "onlineMonthly": 138,
       "inStoreMonthly": 276,
       "promo": "50% off the first 3 months",
-      "status": "verified",
+      "status": "unverified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
       "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "note": "Not on the Dec 31 Storage.com listing. The $138 online price, $276 in-store price, and 2026-12-29 date stay."
     },
     {
       "size": "5x5",
@@ -143,8 +143,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "5x10",
@@ -157,8 +157,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "5x12",
@@ -171,8 +171,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "10x10",
@@ -185,8 +185,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "10x15",
@@ -199,8 +199,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "10x20",
@@ -213,8 +213,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "5x16",
@@ -227,8 +227,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "5x20",
@@ -241,8 +241,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "10x25",
@@ -255,8 +255,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "20x15",
@@ -269,8 +269,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     },
     {
       "size": "20x20",
@@ -283,8 +283,8 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29",
-      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 29, 2026."
+      "lastVerified": "2026-12-31",
+      "note": "Lowest online price and in-store price on the Storage.com listing. CubeSmart's own page did not open. Checked Dec 31, 2026."
     }
   ],
   "facts": [
@@ -294,7 +294,7 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2026-12-31"
     },
     {
       "label": "Access hours",
@@ -302,7 +302,7 @@
       "status": "verified",
       "sourceUrl": "https://www.storage.com/self-storage/texas/college-station/cubesmart-self-storage-college-station-219-manuel-drive-213806/",
       "sourceLabel": "Storage.com listing for CubeSmart on Manuel Drive",
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2026-12-31"
     },
     {
       "label": "Lease",
